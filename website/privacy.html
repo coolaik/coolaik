@@ -62,7 +62,7 @@
 <tr>
 <td>Text you ask to change</td>
 <td>When you slide the mic sideways and say what to change, when you tap the key that applies your own AI prompt, and, only if you switched that on, each time you finish a sentence or finish dictating</td>
-<td>The text in the field, the part you selected, or the sentence you just dictated, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI service you chose in settings (see below), which returns the new text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over.</td>
+<td>The text in the field, the part you selected, or the sentence you just dictated with up to 200 characters of the text right before it, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI service you chose in settings (see below), which returns the new text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over.</td>
 </tr>
 <tr>
 <td>Clipboard</td>
@@ -110,7 +110,8 @@ dictation, by your phone's speech recognition service (see above).</p>
 is saved on your phone. A key on the keyboard hands your text and that instruction to Gemini Nano in the same way.
 If you switch on "Apply it when the mic stops", this happens by itself each time you finish dictating, and with "Check
 each sentence while I talk" with every sentence you dictate, in every app except in password fields; switch them off
-again in the same place. You can turn all AI features off in settings. Google's privacy policy applies to Gemini Nano:
+again in the same place. A single sentence is handed over with up to 200 characters of the text right before it, so
+that the AI understands it better. You can turn all AI features off in settings. Google's privacy policy applies to Gemini Nano:
 <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. On phones without Gemini Nano this feature works only with an AI service you
 set up yourself (next section); otherwise no text is handed over.</p>
 <h2>Changing text with an AI service on the internet (optional)</h2>
