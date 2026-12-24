@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoolAik: Cool AI Keyboard</title>
+<meta name="description" content="CoolAik, the Cool AI Keyboard for Android: one short bar with a big mic. Hold it, speak, let go. Then say what to change, and AI rewrites it. No ads, no account, no tracking.">
+<meta property="og:title" content="CoolAik: Cool AI Keyboard">
+<meta property="og:description" content="A voice keyboard for Android: one short bar with a big mic. Hold to talk, then say what to change and on-device AI rewrites it.">
+<meta name="theme-color" content="#5B5BD6">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=0.4.5c">
+</head>
+<body>
+
+<header class="band indigo">
+  <div class="top">
+    <a class="brand" href="./"><img class="logo" src="icon.svg" alt="" width="44" height="44">CoolAik</a>
+    <nav aria-label="Sections">
+      <a href="#ai">AI</a>
+      <a href="#keys">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/coolaik/coolaik">GitHub</a>
+    </nav>
+  </div>
+  <div class="wrap split">
+    <div>
+      <h1>Talk.<br>Don’t type.</h1>
+      <p class="lead">CoolAik, the Cool AI Keyboard, is an Android keyboard you talk to. Instead of rows of letters it’s one short bar with a big mic: hold it, speak, and let go. Your words appear as you say them. Not quite right? Say what to change, and the AI on your phone rewrites it.</p>
+      <div class="cta">
+        <a class="btn solid" href="https://forms.gle/H5m47oLK94hWNd7a7">Ask for an invite</a>
+      </div>
+      <p class="note">For Android 10 and newer. Invite-only test now, Google Play for everyone soon. Already invited? <a href="https://play.google.com/apps/testing/com.coolaik.keyboard">Get it on Google Play</a>.</p>
+    </div>
+    <img class="pic" src="img/hero.webp" width="1000" height="1330"
+      alt="CoolAik on a phone: a chat where the reply is being dictated, and the keyboard bar magnified, its mic red while listening and a padlock above it.">
+  </div>
+</header>
+
+<main>
+  <span id="help"></span>
+  <section class="band aurora" id="ai">
+    <div class="wrap split flip">
+      <div>
+        <h2>Say what to change.</h2>
+        <p class="lead">Not happy with what you wrote? Slide the mic sideways and say what you want: “make it shorter”, “make it friendlier”, “fix the typos”, “translate it to German”. The AI on your phone rewrites your text, or only the part you selected.</p>
+        <ol class="steps">
+          <li><span class="live"><svg class="ic"><use href="icons.svg?v=0.4.5#mic"/></svg></span>Hold the mic</li>
+          <li><span><svg class="ic"><use href="icons.svg?v=0.4.5#swap"/></svg></span>Slide it sideways</li>
+          <li><span class="shine"><svg class="ic"><use href="icons.svg?v=0.4.5#sparkle"/></svg></span>Say what to change</li>
+        </ol>
+        <p class="rewrite"><del>I regret to inform you that I will be arriving somewhat later than planned</del> <span class="said"><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.4.5#mic"/></svg>You say: “make it shorter and friendlier”</span> <ins><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.4.5#sparkle"/></svg>Sorry, I’m running a bit late!</ins></p>
+        <p class="rewrite"><del>See you tomorrow at eight. I’ll bring the cake.</del> <span class="said"><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.4.5#mic"/></svg>You say: “translate it to German”</span> <ins><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.4.5#sparkle"/></svg>Bis morgen um acht. Ich bringe den Kuchen mit.</ins></p>
+        <p class="note">Changed your mind? Undo brings your own words back. This needs a phone with Gemini Nano, Google’s AI that runs on the phone itself: mostly high-end phones from 2024 on, such as the Pixel 9 Pro or the Galaxy S25. CoolAik’s settings tell you whether yours has it. On any other phone, add your own API key for OpenAI, Claude or Mistral in settings.</p>
+      </div>
+      <img class="pic" src="img/prompt.webp" width="1000" height="1330" loading="lazy"
+        alt="A message on a phone that reads: I regret to inform you that I will be arriving somewhat later than planned. Above the CoolAik bar, magnified, a bubble with a glowing border shows the spoken instruction: Make it shorter and friendlier.">
+    </div>
+    <div class="wrap split" id="own-prompt">
+      <div>
+        <h2>Your own AI skills.</h2>
+        <p class="lead">Is there something you ask for again and again? Save it as a skill, like “translate to German” or “make it friendlier”. Tap the sparkle key for your default skill, or hold it to pick another. The one that comes with CoolAik cleans up what you dictated.</p>
+        <p class="lead">Or let your default skill run by itself: on each sentence as soon as you pause, while the mic stays on, or on the whole text when you stop.</p>
+        <p class="rewrite"><del>Um, let’s meet at four, no, five actually</del> <ins><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.4.5#sparkle"/></svg>Let’s meet at five.</ins></p>
+        <p class="rewrite"><del>hey can you send me the adress for tomorow</del> <ins><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.4.5#sparkle"/></svg>Hey, can you send me the address for tomorrow?</ins></p>
+        <p class="note">Undo takes it back, like every change. This needs Gemini Nano too, or your own API key.</p>
+      </div>
+      <img class="pic" src="img/own-prompt.webp" width="1000" height="1330" loading="lazy"
+        alt="The AI skills page of CoolAik's settings on a phone: Clean up dictation is the default, with To German, Friendlier and a row to add another below it. Magnified below, a message with typing mistakes above the CoolAik bar, where holding the sparkle key shows the three skills to pick from.">
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split">
+      <div>
+        <h2>Keep your screen.</h2>
+        <p class="lead">A full keyboard covers about a third of the screen. CoolAik is one short bar, so you see more of the chat, the email or the page you’re writing in.</p>
+      </div>
+      <figure class="pic">
+        <img src="img/compare.webp" width="1040" height="1080" loading="lazy"
+          alt="The same chat on two phones. With a usual keyboard, letters fill the lower third of the screen. With CoolAik, only a slim bar sits under the chat.">
+        <figcaption class="labels"><span>A usual keyboard</span><span class="us">CoolAik</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band sand" id="keys">
+    <div class="wrap">
+      <h2>Every key in one bar.</h2>
+      <p class="lead">The mic sits in the middle. Around it, the few keys that dictation still needs. This is the bar you start with.</p>
+      <img class="barpic" src="img/bar.webp" width="1080" height="168" loading="lazy"
+        alt="The CoolAik bar: paste, emoji and undo keys, the blue mic with the language code EN, then space, delete and a round Enter key.">
+      <ul class="keys">
+        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.4.5#paste"/></svg></span><h3>Paste</h3><p>Tap for your last copy. Hold it for your clipboard history, plus select all, cut and copy.</p></li>
+        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.4.5#emoji"/></svg></span><h3>Emoji</h3><p>Opens the emoji panel. Hold it for settings.</p></li>
+        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.4.5#undo"/></svg></span><h3>Undo</h3><p>Takes back CoolAik’s last edit. Hold it or swipe up to redo.</p></li>
+        <li><span class="k acc"><svg class="ic" style="font-size:28px"><use href="icons.svg?v=0.4.5#mic"/></svg></span><h3>Talk</h3><p>Hold and speak, let go to finish. Slide up to lock it, or sideways to say what to change.</p></li>
+        <li><span class="k acc">EN</span><h3>Language</h3><p>Tap to switch between your phone’s languages. Hold it to add more.</p></li>
+        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.4.5#space"/></svg></span><h3>Space</h3><p>One space. CoolAik already puts one between two dictations.</p></li>
+        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.4.5#backspace"/></svg></span><h3>Delete</h3><p>Tap for one character, hold to delete whole words.</p></li>
+        <li><span class="k ton"><svg class="ic"><use href="icons.svg?v=0.4.5#return"/></svg></span><h3>Enter</h3><p>Search, send, go, done or a new line: whatever the app expects. Hold it to switch keyboards, swipe up for more keys.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="your-keys">
+    <div class="wrap split">
+      <div>
+        <h2>Your keys, your bar.</h2>
+        <p class="lead">CoolAik changes its keys to fit the field you’re in: an @ for email, a slash for web addresses, 123 for numbers, phone numbers and dates. Want something else there? In settings, tap a place beside the mic and pick its key.</p>
+        <p class="note">To pick from: a cursor key you hold and slide, full stop, comma, question mark, select all, copy, cut, clipboard history, a key that switches to a keyboard with letters, and more. The mic and Enter stay where they are.</p>
+      </div>
+      <img class="pic" src="img/fields.webp" width="1000" height="1190" loading="lazy"
+        alt="Six CoolAik bars, one for each kind of field. Text: paste, emoji, undo, the mic, space, delete and Enter. Email: an at sign, a hyphen and a full stop instead. Web: a slash, a colon and a full stop. Numbers, Phone and Date and time start with a 123 key.">
+    </div>
+  </section>
+
+  <section class="band sand" id="custom-keys">
+    <div class="wrap split flip">
+      <div>
+        <h2>Add keys of your own.</h2>
+        <p class="lead">Need a $ every day, or a .com? Make a key that types it and put it on any bar. Then give your keys a second and a third job: choose what a long press and a swipe up on a key do. Start a swipe, and a bubble above the key shows what it will do.</p>
+      </div>
+      <img class="pic" src="img/custom.webp" width="1000" height="1330" loading="lazy"
+        alt="The Keys page of CoolAik's settings on a phone. Magnified, its Custom keys: a full stop, comma, question mark, @, hyphen, slash and colon that come with the app, two that were made, a dollar sign and .com, and a row to add another.">
+    </div>
+  </section>
+
+  <section class="band" id="more-keys">
+    <div class="wrap split">
+      <div>
+        <h2>More keys, one swipe away.</h2>
+        <p class="lead">Swipe up on Enter, and every key that isn’t on your bar appears above it: 123 for numbers and symbols, punctuation, select all, copy, cut and the rest. The panel floats over your app instead of pushing it up, and closes after one tap.</p>
+      </div>
+      <img class="pic" src="img/more.webp" width="1000" height="1330" loading="lazy"
+        alt="A chat on a phone with the More keys panel open above the CoolAik bar, magnified: rows of keys such as 123, full stop, comma, question mark, select all, copy and cut.">
+    </div>
+  </section>
+
+  <section class="band midnight" id="hands-free">
+    <div class="wrap split">
+      <div>
+        <h2>Hands-free.</h2>
+        <p class="lead">Hold the mic and slide up to the padlock. Now you can lift your finger, put the phone down and keep talking as long as you like.</p>
+        <ol class="steps">
+          <li><span class="live"><svg class="ic"><use href="icons.svg?v=0.4.5#mic"/></svg></span>Hold the mic</li>
+          <li><span><svg class="ic"><use href="icons.svg?v=0.4.5#lock_open"/></svg></span>Slide up to the padlock</li>
+          <li><span class="live"><svg class="ic"><use href="icons.svg?v=0.4.5#stop"/></svg></span>Talk, then tap stop</li>
+        </ol>
+      </div>
+      <img class="pic" style="width:min(100%,360px)" src="img/hands-free.webp" width="620" height="1240" loading="lazy"
+        alt="CoolAik in dark mode with the mic locked: a long message is being dictated and the red mic shows a stop button.">
+    </div>
+  </section>
+
+  <section class="band" id="clipboard">
+    <div class="wrap split flip">
+      <div>
+        <h2>Your clipboard, remembered.</h2>
+        <p class="lead">Hold Paste to see the last things you copied and paste any of them again, with select all, cut and copy right there. CoolAik keeps your last 50 copies, or as many as you choose in settings, and never keeps passwords.</p>
+      </div>
+      <img class="pic" src="img/clipboard.webp" width="1000" height="1330" loading="lazy"
+        alt="CoolAik's clipboard panel open above the keyboard: select all, cut and copy, then a list of recent copies, each with a button to remove it.">
+    </div>
+  </section>
+
+  <section class="band ink" id="themes">
+    <div class="wrap split">
+      <div>
+        <h2>Make it yours.</h2>
+        <p class="lead">Follow your phone’s light or dark mode, or pick Light, Dark, Midnight, Forest, Plum, Sand, Mint or Rose. Then give the mic and Enter key an accent colour: blue, indigo, purple, green, teal or graphite. And lift the keys off the bottom edge of the screen, as far as suits your thumb.</p>
+      </div>
+      <img class="pic" src="img/themes.webp" width="1080" height="1460" loading="lazy"
+        alt="Eight CoolAik bars in different themes: light, dark, sand, midnight, mint, forest, rose and plum, each with its own accent colour.">
+    </div>
+  </section>
+
+  <section class="band sand" id="commands">
+    <div class="wrap">
+      <h2>Say it instead of tapping it.</h2>
+      <p class="note">Pause, then say a command on its own. Inside a sentence the same words are written as usual. Commands follow the language on the mic.</p>
+      <ul class="checks">
+        <li><h3>“Delete last word”</h3><p>Deletes the last word. “Clear” deletes the last sentence, “clear all” everything.</p></li>
+        <li><h3>“Undo”</h3><p>Takes back the last change, a command’s too.</p></li>
+        <li><h3>“Send”</h3><p>Presses Enter: sends the message, searches, or starts a new line. “Next” goes to the next field.</p></li>
+        <li><h3>“New line”</h3><p>Starts a new line and never sends. “Next line” and “enter” do the same.</p></li>
+        <li><h3>“Stop”</h3><p>Turns the mic off when it is locked.</p></li>
+        <li><h3>“Fix it”</h3><p>The AI fixes typos, grammar and punctuation. Undo brings your own words back.</p></li>
+        <li><h3>“Heart emoji”</h3><p>An emoji by its name: heart, thumbs up, laughing, fire, party and about fifty more.</p></li>
+        <li><h3>Words to replace</h3><p>Make your own list in settings, like “hyphen” for - or “plus” for +. CoolAik writes the sign wherever you say the word, also inside a sentence, in any language and without AI.</p></li>
+        <li><h3>Your words, your languages</h3><p>CoolAik comes with the English words. In settings, under Voice and AI, open Voice commands to change them: add a way to say a command, or take one out. One button has the AI translate them into your phone’s other languages, and you can change those too. A language has commands once it is translated.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="privacy">
+    <div class="wrap">
+      <h2>Private by design.</h2>
+      <ul class="checks">
+        <li><h3>Nothing sent unless you choose it</h3><p>CoolAik uses the internet for one thing only: an AI service, if you choose one and add your own API key. Without one, it sends nothing anywhere.</p></li>
+        <li><h3>No ads, no tracking</h3><p>No analytics, no advertising, no account to sign in to.</p></li>
+        <li><h3>Your clipboard stays here</h3><p>Clipboard history is kept only on your phone, and passwords are never kept. Turn it off or clear it in settings.</p></li>
+        <li><h3>AI where you choose</h3><p>When you ask for a change, or by itself if you switched that on, CoolAik hands your text to Gemini Nano, Google’s AI that runs on the phone itself, or to OpenAI, Claude or Mistral if you set one up with your own key. Never in password fields.</p></li>
+        <li><h3>Your phone does the listening</h3><p>Your phone’s speech recognition service (on most phones, Google’s) turns your voice into text, under its own privacy policy. In some languages, such as Persian, CoolAik passes it the sound itself. It never saves a recording of your voice.</p></li>
+      </ul>
+      <a class="more" href="privacy.html">Read the privacy policy</a>
+    </div>
+  </section>
+
+  <section class="band sand" id="faq">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <div class="faq">
+      <details><summary>What do I need?</summary><p>An Android phone with Android 10 or newer, and a speech recognition service. Most phones have Google’s built in. Changing text by voice also needs Gemini Nano, which only newer high-end phones have, or your own API key for OpenAI, Claude or Mistral.</p></details>
+      <details><summary>Can my phone change text by voice?</summary><p>If it has Gemini Nano, Google’s AI that runs on the phone itself. Those are mostly high-end phones from 2024 on, such as the Pixel 9 Pro or the Galaxy S25. CoolAik’s settings tell you (hold the emoji key). On any other phone, choose OpenAI, Claude or Mistral in settings under Voice and AI and add your own API key: then the text you ask to change is sent to that service. Dictation and everything else work on every phone with Android 10 or newer.</p></details>
+      <details><summary>Which languages can I speak?</summary><p>The languages set on your phone that its speech service understands. Add them in your phone’s language settings (hold the language code on the mic to get there), then tap the code to switch before you talk.</p></details>
+      <details><summary>Can I type letters with it?</summary><p>No, CoolAik is for talking. It has a panel of numbers and symbols (the 123 key), but no letters. When you need to type, for a password for example, hold Enter and pick another keyboard.</p></details>
+      <details><summary>The mic doesn’t hear me. What now?</summary><p>CoolAik uses your phone’s speech service. If the one your phone is set to doesn’t work, CoolAik tries the others on the phone by itself, Google’s first. If none works, install “Speech Recognition &amp; Synthesis” by Google from the Play Store, and allow the microphone for the Google app in your phone’s settings.</p></details>
+      <details><summary>Can I give commands by voice?</summary><p>Yes. Pause, then say one on its own: “delete last word”, “clear”, “clear all”, “undo”, “send”, “new line”, “next”, “stop”, “fix it”, or an emoji by name, like “heart emoji”. The words are English; for your other languages, have the AI translate them in settings. Inside a sentence the same words are written as usual. Punctuation as you speak and following the language you speak are switches in settings too, and work where your phone’s speech service can do them.</p></details>
+      <details><summary>Can I change the keys?</summary><p>Yes, every key beside the mic except Enter, separately for text, email, web, number, phone and date fields. You can also choose what a long press and a swipe up on a key do, and make up to fifteen keys of your own (punctuation marks such as . , ? and @ come ready-made). It’s all in settings, under Keys.</p></details>
+      <details><summary>Can it tidy up my text by itself?</summary><p>On a phone with Gemini Nano, or with your own API key for OpenAI, Claude or Mistral, yes. In settings, under Voice and AI, switch on “Check each sentence while I talk” to have every sentence cleaned up when you pause, “Apply it when the mic stops” for the whole text at the end, or both. They use your default AI skill: the one that comes with CoolAik, or one you wrote. With an AI service, each sentence is one request to it. Undo brings your own words back.</p></details>
+      <details><summary>Where are the settings?</summary><p>Hold the emoji key, or open CoolAik from your app list. Settings are sorted into pages: Voice and AI, Look, Keys, Clipboard, and About with bug reports and the wishlist.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band indigo" id="get">
+    <div class="wrap">
+      <h2>Get CoolAik</h2>
+      <p class="lead">CoolAik is in an invite-only test right now, and will be on Google Play for everyone after that. Want to try it now? Leave your Google Play email and you’ll get an invite.</p>
+      <div class="cta">
+        <a class="btn solid" href="https://forms.gle/H5m47oLK94hWNd7a7">Ask for an invite</a>
+      </div>
+      <p class="note">Already invited? <a href="https://play.google.com/apps/testing/com.coolaik.keyboard">Get it on Google Play</a>, signed in with the email you gave.</p>
+      <p class="note">Found a bug or missing something? <a href="https://github.com/coolaik/coolaik/issues/new?labels=bug">Report a bug</a> or <a href="https://github.com/coolaik/coolaik/issues/new?labels=enhancement">add it to the wishlist</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="band ink slim">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="https://github.com/coolaik/coolaik">GitHub</a>
+      <a href="https://github.com/coolaik/coolaik/issues">Issues</a>
+    </nav>
+    <p>Android and Google Play are trademarks of Google LLC.</p>
+  </div>
+</footer>
+
+</body>
+</html>

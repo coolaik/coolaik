@@ -1,0 +1,108 @@
+# CoolAik Privacy Policy
+
+Effective date: 24 December 2026
+
+CoolAik is a voice keyboard for Android. This policy explains what happens to your information when you use it.
+
+## In short
+
+- CoolAik uses the internet for **one thing only, and only if you set it up**: changing your text with an AI service
+  that you choose and give your own API key for (OpenAI, Claude or Mistral). Unless you do that, CoolAik sends nothing
+  anywhere. There is no account, no advertising and no analytics. The developers never receive anything you say or type.
+- CoolAik keeps a **clipboard history** of your recent copies **on your phone only**. You choose how many, or turn it off.
+- Your speech is turned into text by **your phone's speech recognition service** (on most phones, Google's). That
+  service may process your voice on its own servers, under its own privacy policy.
+- When you ask CoolAik to **change your text**, by voice or with a prompt you saved, the text is rewritten by
+  **Gemini Nano on your phone**, Google's AI that is part of Android on some phones. If you chose an AI service on
+  the internet instead, the text goes to that service and nowhere else.
+
+## What CoolAik handles, and where it stays
+
+| What | When | Where it goes |
+|---|---|---|
+| Your voice | Only while you hold or lock the mic | Passed to your phone's speech recognition service, which returns the text. In some languages, such as Persian, CoolAik records the sound itself to pass it on (see below). It never saves the sound, and never sends it over the internet itself. |
+| Text in the field you're editing | While you use the keyboard | CoolAik reads a short piece of text next to the cursor to delete words, add spaces between dictations, and check that Undo is safe. It remembers its own recent edits in memory so Undo and Redo work. That memory is cleared when you move to another text field, and is never saved. |
+| Text you ask to change | When you slide the mic sideways and say what to change, when you tap the key that applies your own AI prompt, and, only if you switched that on, each time you finish a sentence or finish dictating | The text in the field, the part you selected, or the sentence you just dictated, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI service you chose in settings (see below), which returns the new text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over. |
+| Clipboard | When you tap Paste | The last thing you copied is inserted into the text field. |
+| Clipboard history | When you copy text while CoolAik is your keyboard | Your last 50 copied texts (or the number you choose in CoolAik's settings, or none) are kept on your phone so you can paste them again. Copies that apps mark as sensitive, such as passwords from a password manager, are never kept. Nothing is sent anywhere. Removed when you clear the history, turn it off, clear the app's data or uninstall it. |
+| Your settings: speech language, recently used emoji, theme, the keys you chose and made, your own AI prompt | When you change them | Saved on your phone only. Removed when you clear the app's data or uninstall it. |
+| Your API key, if you add one | When you choose an AI service on the internet | Saved on your phone only, encrypted with a key that Android's keystore holds. Sent only to the service it belongs to, with each request. Removed when you delete it in settings, clear the app's data or uninstall the app. |
+| The keyboards on your phone | When you use the key that switches to a keyboard with letters | CoolAik asks Android which other keyboards are switched on, to find one in the mic's language. The list isn't saved or sent anywhere. |
+
+## Speech recognition by your phone
+
+CoolAik uses Android's built-in speech recognition (`SpeechRecognizer`). On most phones that's provided by Google, which
+may send your audio to Google to turn it into text. That processing is covered by the provider's privacy policy. For
+Google, that's https://policies.google.com/privacy. CoolAik uses the speech service set
+as the default in your phone's settings. If that one doesn't work, CoolAik tries the other speech services installed on
+your phone, Google's first, and keeps using the one that works.
+
+Usually the speech service listens to the microphone itself. In some languages it misses parts of longer dictations.
+In Persian, and in any other language where CoolAik notices this, CoolAik (from version 0.4.13, on Android 13 or newer)
+records the sound itself, only while the mic is held or locked, and passes it to that same speech service in short
+pieces. The sound is held only in the phone's memory, is never saved to a file, and goes nowhere else.
+
+## Changing text with AI (Gemini Nano)
+
+On phones that have it, CoolAik can rewrite your text when you say what to change. It uses Gemini Nano, an AI model
+that Google provides as part of Android (a system service called AICore) and that runs on the phone itself. CoolAik
+hands it the text and your instruction, and gets the new text back. The instruction itself is heard like any other
+dictation, by your phone's speech recognition service (see above).
+
+You can also write one instruction of your own in CoolAik's settings, such as "fix the grammar and punctuation". It
+is saved on your phone. A key on the keyboard hands your text and that instruction to Gemini Nano in the same way.
+If you switch on "Apply it when the mic stops", this happens by itself each time you finish dictating, and with "Check
+each sentence while I talk" with every sentence you dictate, in every app except in password fields; switch them off
+again in the same place. You can turn all AI features off in settings. Google's privacy policy applies to Gemini Nano:
+https://policies.google.com/privacy. On phones without Gemini Nano this feature works only with an AI service you
+set up yourself (next section); otherwise no text is handed over.
+
+## Changing text with an AI service on the internet (optional)
+
+In CoolAik's settings you can choose OpenAI, Claude (Anthropic) or Mistral instead of Gemini Nano, and enter an API
+key of your own for it. This is off until you do. Then, each time text is changed as described above, CoolAik sends
+that text and your instruction straight from your phone to the service you chose, over an encrypted connection,
+together with your API key, and gets the new text back. Nothing goes to the developers of CoolAik, and nothing is
+sent at any other time. Text in password fields is never sent.
+
+What the service does with the text is covered by its own terms and privacy policy, and by your account with it:
+OpenAI (https://openai.com/policies/privacy-policy), Anthropic (https://www.anthropic.com/legal/privacy), Mistral
+(https://mistral.ai/terms). The service bills your key for each request. To stop, choose "Phone" in the same
+place, or delete the key.
+
+## Emoji
+
+To show the newest emoji, the emoji panel may ask Google Play services on your phone for an up-to-date emoji font.
+That request contains no text you type.
+
+## Permissions
+
+- **Microphone**: for dictation, used only while the mic is held or locked.
+- **Vibration**: short vibrations when dictation starts, locks and stops, and when you swipe a key.
+- **Internet**: only to reach the AI service you chose, if you chose one. Android grants this permission to apps
+  without asking, so CoolAik can't ask for it only then; it is not used for anything else.
+
+## Android's keyboard warning
+
+When you turn on any keyboard that isn't built into your phone, Android warns that it "may be able to collect all text
+you type". CoolAik doesn't store what you type or say. The only text it keeps is your clipboard history, on your phone,
+and it sends text nowhere, unless you chose an AI service on the internet and ask for a change.
+
+## Links you open
+
+The app's About screen links to GitHub, for bug reports, the wishlist and the project's page. If you open them, GitHub's
+privacy policy applies. A new bug report is pre-filled with the app version, Android version and phone model, which you
+can change or delete before you send it.
+
+## Children
+
+CoolAik doesn't collect personal information from anyone, including children.
+
+## Changes
+
+If this policy changes, the new version will be published at this address with a new effective date.
+
+## Contact
+
+Open an issue at https://github.com/coolaik/coolaik/issues, or email the developer address shown on CoolAik's Google
+Play page.
