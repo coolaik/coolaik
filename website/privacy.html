@@ -65,6 +65,11 @@
 <td>The text in the field, the part you selected, or the sentence you just dictated with up to 200 characters of the text right before it, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI service you chose in settings (see below), which returns the new text. The name the app gives the field, such as "First name", can be sent along with your text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over.</td>
 </tr>
 <tr>
+<td>The name of the field you are in</td>
+<td>When your text goes to the AI, and only if you switched on "Read field names in more apps" and allowed it in Android's accessibility settings</td>
+<td>Android's accessibility service tells CoolAik what the field is called, such as "First name", and whether it has several lines. The name goes to the AI with your text (see above). CoolAik uses nothing else from the screen, saves nothing of it and leaves password fields alone. You can switch it off in CoolAik's settings at any time.</td>
+</tr>
+<tr>
 <td>Clipboard</td>
 <td>When you tap Paste</td>
 <td>The last thing you copied is inserted into the text field.</td>
@@ -133,6 +138,8 @@ That request contains no text you type.</p>
 <li><strong>Vibration</strong>: short vibrations when dictation starts, locks and stops, and when you swipe a key.</li>
 <li><strong>Internet</strong>: only to reach the AI service you chose, if you chose one. Android grants this permission to apps
   without asking, so CoolAik can't ask for it only then; it is not used for anything else.</li>
+<li><strong>Accessibility service</strong> (from version 0.5.0): only if you switched on "Read field names in more apps", to see what the field you are in is for. It is off until you
+  allow it in Android's settings, and it is not used for anything else.</li>
 </ul>
 <h2>Android's keyboard warning</h2>
 <p>When you turn on any keyboard that isn't built into your phone, Android warns that it "may be able to collect all text
