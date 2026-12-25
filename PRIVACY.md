@@ -1,6 +1,6 @@
 # CoolAik Privacy Policy
 
-Effective date: 24 December 2026
+Effective date: 25 December 2026
 
 CoolAik is a voice keyboard for Android. This policy explains what happens to your information when you use it.
 
@@ -22,7 +22,7 @@ CoolAik is a voice keyboard for Android. This policy explains what happens to yo
 |---|---|---|
 | Your voice | Only while you hold or lock the mic | Passed to your phone's speech recognition service, which returns the text. In some languages, such as Persian, CoolAik records the sound itself to pass it on (see below). It never saves the sound, and never sends it over the internet itself. |
 | Text in the field you're editing | While you use the keyboard | CoolAik reads a short piece of text next to the cursor to delete words, add spaces between dictations, and check that Undo is safe. It remembers its own recent edits in memory so Undo and Redo work. That memory is cleared when you move to another text field, and is never saved. |
-| Text you ask to change | When you slide the mic sideways and say what to change, when you tap the key that applies your own AI prompt, and, only if you switched that on, each time you finish a sentence or finish dictating | The text in the field, the part you selected, or the sentence you just dictated with up to 200 characters of the text right before it, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI service you chose in settings (see below), which returns the new text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over. |
+| Text you ask to change | When you slide the mic sideways and say what to change, when you tap the key that applies your own AI prompt, and, only if you switched that on, each time you finish a sentence or finish dictating | The text in the field, the part you selected, or the sentence you just dictated with up to 200 characters of the text right before it, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI service you chose in settings (see below), which returns the new text. The name the app gives the field, such as "First name", can be sent along with your text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over. |
 | Clipboard | When you tap Paste | The last thing you copied is inserted into the text field. |
 | Clipboard history | When you copy text while CoolAik is your keyboard | Your last 50 copied texts (or the number you choose in CoolAik's settings, or none) are kept on your phone so you can paste them again. Copies that apps mark as sensitive, such as passwords from a password manager, are never kept. Nothing is sent anywhere. Removed when you clear the history, turn it off, clear the app's data or uninstall it. |
 | Your settings: speech language, recently used emoji, theme, the keys you chose and made, your own AI prompt | When you change them | Saved on your phone only. Removed when you clear the app's data or uninstall it. |
