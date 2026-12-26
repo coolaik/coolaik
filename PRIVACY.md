@@ -9,7 +9,8 @@ CoolAik is a voice keyboard for Android. This policy explains what happens to yo
 - CoolAik uses the internet for **one thing only, and only if you set it up**: changing your text with an AI service
   that you choose and give your own API key for (OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter). Unless you do that, CoolAik sends nothing
   anywhere. There is no account, no advertising and no analytics. The developers never receive anything you say or type.
-- CoolAik keeps a **clipboard history** of your recent copies **on your phone only**. You choose how many, or turn it off.
+- CoolAik keeps a **clipboard history** of your recent copies **on your phone only**. You choose how many, pin the ones to
+  keep, or turn it off.
 - Your speech is turned into text by **your phone's speech recognition service** (on most phones, Google's). That
   service may process your voice on its own servers, under its own privacy policy.
 - When you ask CoolAik to **change your text**, by voice or with a prompt you saved, the text is rewritten by
@@ -25,7 +26,7 @@ CoolAik is a voice keyboard for Android. This policy explains what happens to yo
 | Text you ask to change | When you slide the mic sideways and say what to change, when you tap the key that applies your own AI prompt, and, only if you switched that on, each time you finish a sentence or finish dictating | The text in the field, the part you selected, or the sentence you just dictated with up to 200 characters of the text right before it, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI service you chose in settings (see below), which returns the new text. The name the app gives the field, such as "First name", can be sent along with your text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over. |
 | The name of the field you are in | When your text goes to the AI, and only if you switched on "Read field names in more apps" and allowed it in Android's accessibility settings | Android's accessibility service tells CoolAik what the field is called, such as "First name", and whether it has several lines. The name goes to the AI with your text (see above). CoolAik uses nothing else from the screen, saves nothing of it and leaves password fields alone. You can switch it off in CoolAik's settings at any time. |
 | Clipboard | When you tap Paste | The last thing you copied is inserted into the text field. |
-| Clipboard history | When you copy text while CoolAik is your keyboard | Your last 50 copied texts (or the number you choose in CoolAik's settings, or none) are kept on your phone so you can paste them again. Copies that apps mark as sensitive, such as passwords from a password manager, are never kept. Nothing is sent anywhere. Removed when you clear the history, turn it off, clear the app's data or uninstall it. |
+| Clipboard history | When you copy text while CoolAik is your keyboard | Your last 50 copied texts (or the number you choose in CoolAik's settings, or none) are kept on your phone so you can paste them again. Copies that apps mark as sensitive, such as passwords from a password manager, are never kept. Nothing is sent anywhere. Removed when you clear the history, turn it off, clear the app's data or uninstall it. A copy you pin stays when you clear the history or turn it off, until you remove it, clear the app's data or uninstall it. |
 | Your settings: speech language, recently used emoji, theme, the keys you chose and made, your own AI prompt | When you change them | Saved on your phone only. Removed when you clear the app's data or uninstall it. |
 | Your API key, if you add one | When you choose an AI service on the internet | Saved on your phone only, encrypted with a key that Android's keystore holds. Sent only to the service it belongs to, with each request. Removed when you delete it in settings, clear the app's data or uninstall the app. |
 | The keyboards on your phone | When you use the key that switches to a keyboard with letters | CoolAik asks Android which other keyboards are switched on, to find one in the mic's language. The list isn't saved or sent anywhere. |
@@ -93,7 +94,7 @@ That request contains no text you type.
 ## Android's keyboard warning
 
 When you turn on any keyboard that isn't built into your phone, Android warns that it "may be able to collect all text
-you type". CoolAik doesn't store what you type or say. The only text it keeps is your clipboard history, on your phone,
+you type". CoolAik doesn't store what you type or say. The only text it keeps is your clipboard history and the copies you pinned, on your phone,
 and it sends text nowhere, unless you chose an AI service on the internet and ask for a change.
 
 ## Links you open
