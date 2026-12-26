@@ -1,13 +1,13 @@
 # CoolAik Privacy Policy
 
-Effective date: 25 December 2026
+Effective date: 26 December 2026
 
 CoolAik is a voice keyboard for Android. This policy explains what happens to your information when you use it.
 
 ## In short
 
 - CoolAik uses the internet for **one thing only, and only if you set it up**: changing your text with an AI service
-  that you choose and give your own API key for (OpenAI, Claude or Mistral). Unless you do that, CoolAik sends nothing
+  that you choose and give your own API key for (OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter). Unless you do that, CoolAik sends nothing
   anywhere. There is no account, no advertising and no analytics. The developers never receive anything you say or type.
 - CoolAik keeps a **clipboard history** of your recent copies **on your phone only**. You choose how many, or turn it off.
 - Your speech is turned into text by **your phone's speech recognition service** (on most phones, Google's). That
@@ -52,25 +52,29 @@ dictation, by your phone's speech recognition service (see above).
 
 You can also write one instruction of your own in CoolAik's settings, such as "fix the grammar and punctuation". It
 is saved on your phone. A key on the keyboard hands your text and that instruction to Gemini Nano in the same way.
-If you switch on "Apply it when the mic stops", this happens by itself each time you finish dictating, and with "Check
-each sentence while I talk" with every sentence you dictate, in every app except in password fields; switch them off
-again in the same place. A single sentence is handed over with up to 200 characters of the text right before it, so
-that the AI understands it better. You can turn all AI features off in settings. Google's privacy policy applies to Gemini Nano:
-https://policies.google.com/privacy. On phones without Gemini Nano this feature works only with an AI service you
-set up yourself (next section); otherwise no text is handed over.
+If you switch on "Apply it when the mic stops", this happens by itself each time you finish dictating, and with
+"Check each sentence while I talk" with every sentence you dictate, in every app except in password fields; switch
+them off again in the same place. A single sentence is handed over with up to 200 characters of the text right
+before it, so that the AI understands it better. You can turn all AI features off in settings. Google's privacy
+policy applies to Gemini Nano: https://policies.google.com/privacy. On phones without Gemini Nano this feature works
+only with an AI service you set up yourself (next section); otherwise no text is handed over.
 
 ## Changing text with an AI service on the internet (optional)
 
-In CoolAik's settings you can choose OpenAI, Claude (Anthropic) or Mistral instead of Gemini Nano, and enter an API
-key of your own for it. This is off until you do. Then, each time text is changed as described above, CoolAik sends
-that text and your instruction straight from your phone to the service you chose, over an encrypted connection,
-together with your API key, and gets the new text back. Nothing goes to the developers of CoolAik, and nothing is
-sent at any other time. Text in password fields is never sent.
+In CoolAik's settings you can choose OpenAI, Claude (Anthropic), Gemini (Google), Mistral, Groq or OpenRouter
+instead of Gemini Nano, and enter an API key of your own for it. This is off until you do. Then, each time text is
+changed as described above, CoolAik sends that text and your instruction straight from your phone to the service you
+chose, over an encrypted connection, together with your API key, and gets the new text back. Nothing goes to the
+developers of CoolAik, and nothing is sent at any other time. Text in password fields is never sent.
 
 What the service does with the text is covered by its own terms and privacy policy, and by your account with it:
 OpenAI (https://openai.com/policies/privacy-policy), Anthropic (https://www.anthropic.com/legal/privacy), Mistral
-(https://mistral.ai/terms). The service bills your key for each request. To stop, choose "Phone" in the same
-place, or delete the key.
+(https://mistral.ai/terms), Google (https://ai.google.dev/gemini-api/terms), Groq
+(https://console.groq.com/docs/your-data), OpenRouter (https://openrouter.ai/privacy). With a free Gemini key,
+Google uses what is sent to improve its products, and people there may read it; with a paid key, it doesn't.
+OpenRouter passes your text on to the company that runs the model you chose; some of them, mostly for free models,
+learn from it, which you can forbid in your OpenRouter privacy settings. Paid keys are billed by the service for
+each request. To stop, choose "Gemini Nano, on this phone" in the same place, or delete the key.
 
 ## Emoji
 
