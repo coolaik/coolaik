@@ -9,7 +9,7 @@
 <meta property="og:description" content="A voice keyboard for Android: one short bar with a big mic. Tap or hold to talk, then say what to change and on-device AI rewrites it.">
 <meta name="theme-color" content="#5B5BD6">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=0.6.3">
+<link rel="stylesheet" href="style.css?v=0.6.4">
 </head>
 <body>
 
@@ -52,7 +52,7 @@
         </ol>
         <p class="rewrite"><del>I regret to inform you that I will be arriving somewhat later than planned</del> <span class="said"><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.5.1#mic"/></svg>You say: “make it shorter and friendlier”</span> <ins><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.5.1#sparkle"/></svg>Sorry, I’m running a bit late!</ins></p>
         <p class="rewrite"><del>See you tomorrow at eight. I’ll bring the cake.</del> <span class="said"><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.5.1#mic"/></svg>You say: “translate it to German”</span> <ins><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.5.1#sparkle"/></svg>Bis morgen um acht. Ich bringe den Kuchen mit.</ins></p>
-        <p class="note">Changed your mind? Undo brings your own words back. This needs a phone with Gemini Nano, Google’s AI that runs on the phone itself: mostly high-end phones from 2024 on, such as the Pixel 9 Pro or the Galaxy S25. CoolAik’s settings tell you whether yours has it. On any other phone, add your own API key for OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter in settings.</p>
+        <p class="note">Changed your mind? Swipe up on Delete: Undo brings your own words back. This needs a phone with Gemini Nano, Google’s AI that runs on the phone itself: mostly high-end phones from 2024 on, such as the Pixel 9 Pro or the Galaxy S25. CoolAik’s settings tell you whether yours has it. On any other phone, add your own API key for OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter in settings.</p>
       </div>
       <img class="pic" src="img/prompt.webp" width="1000" height="1330" loading="lazy"
         alt="A message on a phone that reads: I regret to inform you that I will be arriving somewhat later than planned. Above the CoolAik bar, magnified, a bubble with a glowing border shows the spoken instruction: Make it shorter and friendlier.">
@@ -90,15 +90,15 @@
       <h2>Every key in one bar.</h2>
       <p class="lead">The mic sits in the middle. Around it, the few keys that dictation still needs. This is the bar you start with.</p>
       <img class="barpic" src="img/bar.webp" width="1080" height="146" loading="lazy"
-        alt="The CoolAik bar: paste, emoji and undo keys, the blue mic with the language code EN, then space, delete and a round Enter key.">
+        alt="The CoolAik bar: paste, emoji and AI skill keys, the blue mic with the language code EN, then space, delete and a round Enter key.">
       <ul class="keys">
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#paste"/></svg></span><h3>Paste</h3><p>Tap for your last copy. Hold it for your clipboard history and the copies you pinned, plus select all, cut and copy.</p></li>
-        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#emoji"/></svg></span><h3>Emoji</h3><p>Opens the emoji panel. Hold it for settings.</p></li>
-        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#undo"/></svg></span><h3>Undo</h3><p>Takes back CoolAik’s last edit. Hold it to redo.</p></li>
+        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#emoji"/></svg></span><h3>Emoji</h3><p>Opens the emoji panel. Tap its top row and say what you’re looking for.</p></li>
+        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#sparkle"/></svg></span><h3>AI skills</h3><p>Runs your default skills on your text. Hold it to pick one.</p></li>
         <li><span class="k acc"><svg class="ic" style="font-size:28px"><use href="icons.svg?v=0.5.1#mic"/></svg></span><h3>Talk</h3><p>Tap it to talk hands-free, and again to stop. Or hold it while you speak. Slide it sideways to say what to change.</p></li>
         <li><span class="k acc">EN</span><h3>Language</h3><p>Tap to switch between your phone’s languages. Hold it to add more.</p></li>
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#space"/></svg></span><h3>Space</h3><p>One space. CoolAik already puts one between two dictations.</p></li>
-        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#backspace"/></svg></span><h3>Delete</h3><p>Tap for one character, hold to delete whole words.</p></li>
+        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#backspace"/></svg></span><h3>Delete</h3><p>Tap for one character, hold to delete whole words. Swipe up to undo or redo.</p></li>
         <li><span class="k ton"><svg class="ic"><use href="icons.svg?v=0.5.1#return"/></svg></span><h3>Enter</h3><p>Search, send, go, done or a new line: whatever the app expects. Hold it to switch keyboards, swipe up for more keys.</p></li>
       </ul>
     </div>
@@ -112,7 +112,7 @@
         <p class="note">To pick from: a cursor key you hold and slide, full stop, comma, question mark, select all, copy, cut, a key that switches to a keyboard with letters, and more. The mic and Enter stay where they are.</p>
       </div>
       <img class="pic" src="img/fields.webp" width="1000" height="1459" loading="lazy"
-        alt="Six CoolAik bars, one for each kind of field. Text: paste, emoji, undo, the mic, space, delete and Enter. Email: an at sign, a hyphen and a full stop instead. Web: a slash, a colon and a full stop. Numbers, Phone and Date and time start with a 123 key and have a second row with the digits 1 to 0.">
+        alt="Six CoolAik bars, one for each kind of field. Text: paste, emoji, AI skills, the mic, space, delete and Enter. Email: an at sign, a hyphen and a full stop instead. Web: a slash, a colon and a full stop. Numbers, Phone and Date and time start with a 123 key and have a second row with the digits 1 to 0.">
     </div>
   </section>
 
@@ -131,10 +131,10 @@
     <div class="wrap split">
       <div>
         <h2>More keys, one swipe away.</h2>
-        <p class="lead">Swipe up on Enter, and every key that isn’t on your bar appears above it: 123 for numbers and symbols, your AI skills, punctuation and the rest. The panel floats over your app instead of pushing it up, and closes after one tap.</p>
+        <p class="lead">Swipe up on Enter, and every key that isn’t on your bar appears above it: 123 for numbers and symbols, another keyboard, CoolAik’s settings, punctuation and the rest. The panel floats over your app instead of pushing it up, and closes after one tap.</p>
       </div>
       <img class="pic" src="img/more.webp" width="1000" height="1330" loading="lazy"
-        alt="A chat on a phone with the More keys panel open above the CoolAik bar, magnified: keys with their names, Numbers and symbols, Switch keyboard and Apply AI skill, and a row of signs.">
+        alt="A chat on a phone with the More keys panel open above the CoolAik bar, magnified: keys with their names, Numbers and symbols, Switch keyboard and CoolAik settings, and a row of signs.">
     </div>
   </section>
 
@@ -214,14 +214,14 @@
       <h2>Questions</h2>
       <div class="faq">
       <details><summary>What do I need?</summary><p>An Android phone with Android 10 or newer, and a speech recognition service. Most phones have Google’s built in. Changing text by voice also needs Gemini Nano, which only newer high-end phones have, or your own API key for OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter.</p></details>
-      <details><summary>Can my phone change text by voice?</summary><p>If it has Gemini Nano, Google’s AI that runs on the phone itself. Those are mostly high-end phones from 2024 on, such as the Pixel 9 Pro or the Galaxy S25. CoolAik’s settings tell you (hold the emoji key). On any other phone, choose OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter in settings, under AI, and add your own API key: then the text you ask to change is sent to that service. Dictation and everything else work on every phone with Android 10 or newer.</p></details>
+      <details><summary>Can my phone change text by voice?</summary><p>If it has Gemini Nano, Google’s AI that runs on the phone itself. Those are mostly high-end phones from 2024 on, such as the Pixel 9 Pro or the Galaxy S25. CoolAik’s settings tell you. On any other phone, choose OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter in settings, under AI, and add your own API key: then the text you ask to change is sent to that service. Dictation and everything else work on every phone with Android 10 or newer.</p></details>
       <details><summary>Which languages can I speak?</summary><p>The languages set on your phone that its speech service understands. Add them in your phone’s language settings (hold the language code on the mic to get there), then tap the code to switch before you talk.</p></details>
-      <details><summary>Can I type letters with it?</summary><p>No, CoolAik is for talking. It has a panel of numbers and symbols (the 123 key), but no letters. When you need to type, for a password for example, hold Enter and pick another keyboard, or swipe up on Enter and tap Letters. On newer phones, the globe at the bottom right of the screen then brings CoolAik back.</p></details>
+      <details><summary>Can I type letters with it?</summary><p>No, CoolAik is for talking. It has a panel of numbers and symbols (the 123 key), but no letters. When you need to type, for a password for example, hold Enter and pick another keyboard, or swipe up on Enter and tap Switch keyboard. On newer phones, the globe at the bottom right of the screen then brings CoolAik back.</p></details>
       <details><summary>The mic doesn’t hear me. What now?</summary><p>CoolAik uses your phone’s speech service. If the one your phone is set to doesn’t work, CoolAik tries the others on the phone by itself, Google’s first. If none works, install “Speech Recognition &amp; Synthesis” by Google from the Play Store, and allow the microphone for the Google app in your phone’s settings.</p></details>
       <details><summary>Can I give commands by voice?</summary><p>Yes. Pause, then say one on its own: “delete last word”, “clear”, “clear all”, “undo”, “send”, “new line”, “next”, “stop”, “fix it”, or an emoji by name, like “heart emoji”. The words are English; for your other languages, have the AI translate them in settings. Inside a sentence the same words are written as usual. Punctuation as you speak and following the language you speak are switches in settings too, and work where your phone’s speech service can do them.</p></details>
       <details><summary>Can I change the keys?</summary><p>Yes, every key beside the mic except Enter, separately for text, email, web, number, phone and date fields. You can also choose what a long press and a swipe up on a key do, and make up to fifteen keys of your own (punctuation marks such as . , ? and @ come ready-made). It’s all in settings, under Keys.</p></details>
       <details><summary>Can it tidy up my text by itself?</summary><p>On a phone with Gemini Nano, or with your own API key for OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter, yes. It happens each time the mic stops, for the whole text in the field. “Run ticked skills automatically” in settings, under AI, lets you choose: when the mic stops, after each sentence, both or neither. After each sentence is still in beta, and can hide the keyboard for a moment or stop the mic. It uses the AI skills you ticked: at first the one that comes with CoolAik. With an AI service, each time is one request to it. Undo brings your own words back.</p></details>
-      <details><summary>Where are the settings?</summary><p>Hold the emoji key, or open CoolAik from your app list. Settings are sorted into pages: Voice, AI, Look, Keys, Clipboard, and About with bug reports and the wishlist.</p></details>
+      <details><summary>Where are the settings?</summary><p>Swipe up on Enter and tap CoolAik settings, or open CoolAik from your app list. Settings are sorted into pages: Voice, AI, Look, Keys, Clipboard, and About with bug reports and the wishlist.</p></details>
       </div>
     </div>
   </section>
