@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CoolAik: Cool AI Keyboard</title>
-<meta name="description" content="CoolAik, the Cool AI Keyboard for Android: one short bar with a big mic. Hold it, speak, let go. Then say what to change, and AI rewrites it. No ads, no account, no tracking.">
+<meta name="description" content="CoolAik, the Cool AI Keyboard for Android: one short bar with a big mic. Tap or hold it, and speak. Then say what to change, and AI rewrites it. No ads, no account, no tracking.">
 <meta property="og:title" content="CoolAik: Cool AI Keyboard">
-<meta property="og:description" content="A voice keyboard for Android: one short bar with a big mic. Hold to talk, then say what to change and on-device AI rewrites it.">
+<meta property="og:description" content="A voice keyboard for Android: one short bar with a big mic. Tap or hold to talk, then say what to change and on-device AI rewrites it.">
 <meta name="theme-color" content="#5B5BD6">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=0.6.1">
+<link rel="stylesheet" href="style.css?v=0.6.3">
 </head>
 <body>
 
@@ -27,7 +27,7 @@
   <div class="wrap split">
     <div>
       <h1>Talk.<br>Don’t type.</h1>
-      <p class="lead">CoolAik, the Cool AI Keyboard, is an Android keyboard you talk to. Instead of rows of letters it’s one short bar with a big mic: hold it, speak, and let go. Your words appear as you say them. Not quite right? Say what to change, and the AI on your phone rewrites it.</p>
+      <p class="lead">CoolAik, the Cool AI Keyboard, is an Android keyboard you talk to. Instead of rows of letters it’s one short bar with a big mic: tap or hold it, and speak. Your words appear as you say them. Not quite right? Say what to change, and the AI on your phone rewrites it.</p>
       <div class="cta">
         <a class="btn solid" href="https://forms.gle/H5m47oLK94hWNd7a7">Ask for an invite</a>
       </div>
@@ -95,7 +95,7 @@
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#paste"/></svg></span><h3>Paste</h3><p>Tap for your last copy. Hold it for your clipboard history and the copies you pinned, plus select all, cut and copy.</p></li>
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#emoji"/></svg></span><h3>Emoji</h3><p>Opens the emoji panel. Hold it for settings.</p></li>
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#undo"/></svg></span><h3>Undo</h3><p>Takes back CoolAik’s last edit. Hold it to redo.</p></li>
-        <li><span class="k acc"><svg class="ic" style="font-size:28px"><use href="icons.svg?v=0.5.1#mic"/></svg></span><h3>Talk</h3><p>Hold and speak, let go to finish. Or tap it to talk hands-free, and again to stop. Slide it sideways to say what to change.</p></li>
+        <li><span class="k acc"><svg class="ic" style="font-size:28px"><use href="icons.svg?v=0.5.1#mic"/></svg></span><h3>Talk</h3><p>Tap it to talk hands-free, and again to stop. Or hold it while you speak. Slide it sideways to say what to change.</p></li>
         <li><span class="k acc">EN</span><h3>Language</h3><p>Tap to switch between your phone’s languages. Hold it to add more.</p></li>
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#space"/></svg></span><h3>Space</h3><p>One space. CoolAik already puts one between two dictations.</p></li>
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#backspace"/></svg></span><h3>Delete</h3><p>Tap for one character, hold to delete whole words.</p></li>
@@ -142,12 +142,13 @@
     <div class="wrap split">
       <div>
         <h2>Hands-free.</h2>
-        <p class="lead">Tap the mic, or hold it and slide up to the padlock. Now you can lift your finger, put the phone down and keep talking as long as you like.</p>
+        <p class="lead">One tap on the mic, and you can put the phone down and keep talking as long as you like.</p>
         <ol class="steps">
-          <li><span class="live"><svg class="ic"><use href="icons.svg?v=0.5.1#mic"/></svg></span>Hold the mic</li>
-          <li><span><svg class="ic"><use href="icons.svg?v=0.5.1#lock_open"/></svg></span>Slide up to the padlock</li>
-          <li><span class="live"><svg class="ic"><use href="icons.svg?v=0.5.1#wave"/></svg></span>Talk, then tap the mic to stop</li>
+          <li><span class="live"><svg class="ic"><use href="icons.svg?v=0.5.1#mic"/></svg></span>Tap the mic</li>
+          <li><span class="live"><svg class="ic"><use href="icons.svg?v=0.5.1#wave"/></svg></span>Talk: the mic shows your voice</li>
+          <li><span><svg class="ic"><use href="icons.svg?v=0.5.1#mic"/></svg></span>Tap it again to stop</li>
         </ol>
+        <p class="note">Rather hold it? Then it listens until you let go. Slide up to the padlock while you hold, and it stays on, too.</p>
       </div>
       <img class="pic" style="width:min(100%,360px)" src="img/hands-free.webp" width="620" height="1240" loading="lazy"
         alt="CoolAik in dark mode with the mic locked: a long message is being dictated and the red mic shows the voice as a wave.">
@@ -185,7 +186,7 @@
         <li><h3>“Undo”</h3><p>Takes back the last change, a command’s too.</p></li>
         <li><h3>“Send”</h3><p>Presses Enter: sends the message, searches, or starts a new line. “Next” goes to the next field.</p></li>
         <li><h3>“New line”</h3><p>Starts a new line and never sends. “Next line” and “enter” do the same.</p></li>
-        <li><h3>“Stop”</h3><p>Turns the mic off when it is locked.</p></li>
+        <li><h3>“Stop”</h3><p>Turns the mic off, if you aren’t holding it.</p></li>
         <li><h3>“Fix it”</h3><p>The AI fixes typos, grammar and punctuation. Undo brings your own words back.</p></li>
         <li><h3>“Heart emoji”</h3><p>An emoji by its name: heart, thumbs up, laughing, fire, party and about fifty more.</p></li>
         <li><h3>Words to replace</h3><p>Make your own list in settings, like “hyphen” for - or “plus” for +. CoolAik writes the sign wherever you say the word, also inside a sentence, in any language and without AI.</p></li>
