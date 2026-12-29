@@ -92,7 +92,6 @@ That request contains no text you type.
 ## Permissions
 
 - **Microphone**: for dictation, used only while the mic is held or locked.
-- **Vibration**: short vibrations when dictation starts, locks and stops, and when you swipe a key.
 - **Internet**: only to reach the AI service you chose, if you chose one. Android grants this permission to apps
   without asking, so CoolAik can't ask for it only then; it is not used for anything else.
 - **Accessibility service** (from version 0.5.0): only if you switched on "Read field names in more apps", to see what the field you are in is for. It is off until you
