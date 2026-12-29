@@ -1,6 +1,6 @@
 # CoolAik Privacy Policy
 
-Effective date: 27 December 2026
+Effective date: 29 December 2026
 
 CoolAik is a voice keyboard for Android. This policy explains what happens to your information when you use it.
 
@@ -21,7 +21,7 @@ CoolAik is a voice keyboard for Android. This policy explains what happens to yo
 
 | What | When | Where it goes |
 |---|---|---|
-| Your voice | Only while you hold or lock the mic | Passed to your phone's speech recognition service, which returns the text. In some languages, such as Persian, CoolAik records the sound itself to pass it on (see below). It never saves the sound, and never sends it over the internet itself. |
+| Your voice | Only while you hold or lock the mic (a tap locks it, another one stops it) | Passed to your phone's speech recognition service, which returns the text. In some languages, such as Persian, CoolAik records the sound itself to pass it on (see below). It never saves the sound, and never sends it over the internet itself. |
 | Text in the field you're editing | While you use the keyboard | CoolAik reads a short piece of text next to the cursor to delete words, add spaces between dictations, and check that Undo is safe. It remembers its own recent edits in memory so Undo and Redo work. That memory is cleared when you move to another text field, and is never saved. |
 | Text you ask to change | When you slide the mic sideways and say what to change, when you tap the key that applies an AI skill, each time you finish dictating unless you switched that off, and, only if you switched that on, each time you finish a sentence | The text in the field, the part you selected, or the sentence you just dictated with up to 200 characters of the text right before it, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI service you chose in settings (see below), which returns the new text. The name the app gives the field, such as "First name", can be sent along with your text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over. |
 | The name of the field you are in | When your text goes to the AI, and only if you switched on "Read field names in more apps" and allowed it in Android's accessibility settings | Android's accessibility service tells CoolAik what the field is called, such as "First name", and whether it has several lines. The name goes to the AI with your text (see above). CoolAik uses nothing else from the screen, saves nothing of it and leaves password fields alone. You can switch it off in CoolAik's settings at any time. |
@@ -56,9 +56,11 @@ punctuation". They are saved on your phone. A key on the keyboard hands your tex
 the same way. When you write such an instruction, or tap "Pick with AI", Gemini Nano also gets it, to find an emoji
 that fits it. From version 0.5.3, your text is also changed by itself each time you finish dictating, in every app
 except in password fields: CoolAik hands over the text in the field with your default instruction, at first the one
-that comes with CoolAik, which cleans up dictated text. Switch off "Apply it when the mic stops" in settings (AI) if
-you don't want that. If you switch on "Check each sentence while I talk" there, it happens with every sentence you
-dictate, too. A single sentence is handed over with up to 200 characters of the text right before it, so that the AI
+that comes with CoolAik, which cleans up dictated text. If you don't want that, take away the tick at "When the mic
+stops" under "Run ticked skills automatically" in settings (AI). If you tick "After each sentence" there, it happens
+with every sentence you dictate, too.
+(Up to version 0.6.1, these were two switches, "Apply it when the mic stops" and "Check each sentence while I talk".)
+A single sentence is handed over with up to 200 characters of the text right before it, so that the AI
 understands it better. You can turn all AI features off in settings. Google's privacy policy applies to Gemini Nano:
 https://policies.google.com/privacy. On phones without Gemini Nano this feature works only with an AI service you set
 up yourself (next section); otherwise no text is handed over.

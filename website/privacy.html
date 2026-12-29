@@ -25,7 +25,7 @@
   <article class="policy">
 <!-- policy: written from PRIVACY.md by docs/play-store/make_assets.py; edit PRIVACY.md, not this -->
 <h1>CoolAik Privacy Policy</h1>
-<p>Effective date: 27 December 2026</p>
+<p>Effective date: 29 December 2026</p>
 <p>CoolAik is a voice keyboard for Android. This policy explains what happens to your information when you use it.</p>
 <h2>In short</h2>
 <ul>
@@ -52,7 +52,7 @@
 <tbody>
 <tr>
 <td>Your voice</td>
-<td>Only while you hold or lock the mic</td>
+<td>Only while you hold or lock the mic (a tap locks it, another one stops it)</td>
 <td>Passed to your phone's speech recognition service, which returns the text. In some languages, such as Persian, CoolAik records the sound itself to pass it on (see below). It never saves the sound, and never sends it over the internet itself.</td>
 </tr>
 <tr>
@@ -117,9 +117,11 @@ punctuation". They are saved on your phone. A key on the keyboard hands your tex
 the same way. When you write such an instruction, or tap "Pick with AI", Gemini Nano also gets it, to find an emoji
 that fits it. From version 0.5.3, your text is also changed by itself each time you finish dictating, in every app
 except in password fields: CoolAik hands over the text in the field with your default instruction, at first the one
-that comes with CoolAik, which cleans up dictated text. Switch off "Apply it when the mic stops" in settings (AI) if
-you don't want that. If you switch on "Check each sentence while I talk" there, it happens with every sentence you
-dictate, too. A single sentence is handed over with up to 200 characters of the text right before it, so that the AI
+that comes with CoolAik, which cleans up dictated text. If you don't want that, take away the tick at "When the mic
+stops" under "Run ticked skills automatically" in settings (AI). If you tick "After each sentence" there, it happens
+with every sentence you dictate, too.
+(Up to version 0.6.1, these were two switches, "Apply it when the mic stops" and "Check each sentence while I talk".)
+A single sentence is handed over with up to 200 characters of the text right before it, so that the AI
 understands it better. You can turn all AI features off in settings. Google's privacy policy applies to Gemini Nano:
 <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. On phones without Gemini Nano this feature works only with an AI service you set
 up yourself (next section); otherwise no text is handed over.</p>
