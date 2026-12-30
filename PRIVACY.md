@@ -12,7 +12,8 @@ CoolAik is a voice keyboard for Android. This policy explains what happens to yo
 - CoolAik keeps a **clipboard history** of your recent copies **on your phone only**. You choose how many, pin the ones to
   keep, or turn it off.
 - Your speech is turned into text by **your phone's speech recognition service** (on most phones, Google's). That
-  service may process your voice on its own servers, under its own privacy policy.
+  service may process your voice on its own servers, under its own privacy policy. Some languages it understands on the
+  phone itself instead (see below).
 - When you ask CoolAik to **change your text**, by voice or with a prompt you saved, the text is rewritten by
   **Gemini Nano on your phone**, Google's AI that is part of Android on some phones. If you chose an AI service on
   the internet instead, the text goes to that service and nowhere else.
@@ -38,6 +39,11 @@ may send your audio to Google to turn it into text. That processing is covered b
 Google, that's https://policies.google.com/privacy. CoolAik uses the speech service set
 as the default in your phone's settings. If that one doesn't work, CoolAik tries the other speech services installed on
 your phone, Google's first, and keeps using the one that works.
+
+For some languages, Google's speech service can also turn speech into text on the phone itself (from version 0.6.6, on
+Android 13 or newer). If such a language is on your phone, CoolAik asks that service to work without the internet for it.
+If it can't, CoolAik uses the service's online recognition instead. If the language isn't on your phone yet, CoolAik
+offers it once, and in its settings (Voice); Google's service downloads it only after asking you.
 
 Usually the speech service listens to the microphone itself. In some languages it misses parts of longer dictations.
 In Persian, and in any other language where CoolAik notices this, CoolAik (from version 0.4.13, on Android 13 or newer)
