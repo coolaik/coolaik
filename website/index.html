@@ -9,7 +9,7 @@
 <meta property="og:description" content="A voice keyboard for Android: one short bar with a big mic. Tap or hold to talk, then say what to change and on-device AI rewrites it.">
 <meta name="theme-color" content="#5B5BD6">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=0.6.4">
+<link rel="stylesheet" href="style.css?v=0.7.0">
 </head>
 <body>
 
@@ -34,7 +34,7 @@
       <p class="note">For Android 10 and newer. Invite-only test now, Google Play for everyone soon. Already invited? <a href="https://play.google.com/apps/testing/com.coolaik.keyboard">Get it on Google Play</a>.</p>
     </div>
     <img class="pic" src="img/hero.webp" width="1000" height="1330"
-      alt="CoolAik on a phone: a chat where the reply is being dictated, and the keyboard bar magnified, its mic red while listening and a padlock above it.">
+      alt="CoolAik on a phone: a chat where the reply is being dictated, and the keyboard bar magnified, its mic red while listening.">
   </div>
 </header>
 
@@ -55,19 +55,19 @@
         <p class="note">Changed your mind? Swipe up on Delete: Undo brings your own words back. This needs a phone with Gemini Nano, Google’s AI that runs on the phone itself: mostly high-end phones from 2024 on, such as the Pixel 9 Pro or the Galaxy S25. CoolAik’s settings tell you whether yours has it. On any other phone, add your own API key for OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter in settings.</p>
       </div>
       <img class="pic" src="img/prompt.webp" width="1000" height="1330" loading="lazy"
-        alt="A message on a phone that reads: I regret to inform you that I will be arriving somewhat later than planned. Above the CoolAik bar, magnified, a bubble with a glowing border shows the spoken instruction: Make it shorter and friendlier.">
+        alt="A message on a phone that reads: I regret to inform you that I will be arriving somewhat later than planned. In the AI bar under the red mic, magnified, the spoken instruction shines: Make it shorter and friendlier.">
     </div>
     <div class="wrap split" id="own-prompt">
       <div>
         <h2>Your own AI skills.</h2>
-        <p class="lead">Is there something you ask for again and again? Save it as a skill, like “translate to German” or “make it friendlier”. Tap the sparkle key for your default skill, or hold it to pick another. The one that comes with CoolAik cleans up what you dictated.</p>
+        <p class="lead">Is there something you ask for again and again? Save it as a skill, like “translate to German” or “make it friendlier”. Tap the star under the mic to pick one, or hold it to run your default skill. The one that comes with CoolAik cleans up what you dictated.</p>
         <p class="lead">Your default skill runs by itself when you stop talking. Don’t want that? Switch it off in settings.</p>
         <p class="rewrite"><del>Um, let’s meet at four, no, five actually</del> <ins><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.5.1#sparkle"/></svg>Let’s meet at five.</ins></p>
         <p class="rewrite"><del>hey can you send me the adress for tomorow</del> <ins><svg class="ic" aria-hidden="true"><use href="icons.svg?v=0.5.1#sparkle"/></svg>Hey, can you send me the address for tomorrow?</ins></p>
         <p class="note">Undo takes it back, like every change. This needs Gemini Nano too, or your own API key.</p>
       </div>
       <img class="pic" src="img/own-prompt.webp" width="1000" height="1330" loading="lazy"
-        alt="The AI skills page of CoolAik's settings on a phone: Clean up dictation is ticked, with Friendlier, Emojify, Proofread, Rephrase, To German and a row to add another below it. Magnified below, a message with typing mistakes above the CoolAik bar, where holding the sparkle key shows the skills to pick from.">
+        alt="The AI skills page of CoolAik's settings on a phone: Clean up dictation is ticked, with Friendlier, Emojify, Proofread, Rephrase, To German and a row to add another below it. Magnified below, a message with typing mistakes above the CoolAik bar, where a tap on the star shows the skills to pick from.">
     </div>
   </section>
 
@@ -75,11 +75,11 @@
     <div class="wrap split">
       <div>
         <h2>Keep your screen.</h2>
-        <p class="lead">A full keyboard covers about a third of the screen. CoolAik is one short bar, so you see more of the chat, the email or the page you’re writing in.</p>
+        <p class="lead">A full keyboard covers about a third of the screen. CoolAik is two slim rows, so you see more of the chat, the email or the page you’re writing in.</p>
       </div>
       <figure class="pic">
         <img src="img/compare.webp" width="1040" height="1080" loading="lazy"
-          alt="The same chat on two phones. With a usual keyboard, letters fill the lower third of the screen. With CoolAik, only a slim bar sits under the chat.">
+          alt="The same chat on two phones. With a usual keyboard, letters fill the lower third of the screen. With CoolAik, only two slim rows sit under the chat.">
         <figcaption class="labels"><span>A usual keyboard</span><span class="us">CoolAik</span></figcaption>
       </figure>
     </div>
@@ -87,19 +87,20 @@
 
   <section class="band sand" id="keys">
     <div class="wrap">
-      <h2>Every key in one bar.</h2>
+      <h2>Every key in one place.</h2>
       <p class="lead">The mic sits in the middle. Around it, the few keys that dictation still needs. This is the bar you start with.</p>
-      <img class="barpic" src="img/bar.webp" width="1080" height="146" loading="lazy"
-        alt="The CoolAik bar: paste, emoji and AI skill keys, the blue mic with the language code EN, then space, delete and a round Enter key.">
+      <img class="barpic" src="img/bar.webp" width="1080" height="272" loading="lazy"
+        alt="The CoolAik keyboard: paste, emoji and 123, the blue mic with the language code EN, then space, delete and a round Enter key. Under them, the AI bar with a star.">
       <ul class="keys">
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#paste"/></svg></span><h3>Paste</h3><p>Tap for your last copy. Hold it for your clipboard history and the copies you pinned, plus select all, cut and copy.</p></li>
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#emoji"/></svg></span><h3>Emoji</h3><p>Opens the emoji panel. Tap its top row and say what you’re looking for.</p></li>
-        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#sparkle"/></svg></span><h3>AI skills</h3><p>The star in the bar under the mic. Tap it to pick a skill, hold it to run your default ones.</p></li>
+        <li><span class="k num">123</span><h3>Numbers</h3><p>Opens digits, punctuation and symbols, as your language writes them. Tap it again to close them.</p></li>
         <li><span class="k acc"><svg class="ic" style="font-size:28px"><use href="icons.svg?v=0.5.1#mic"/></svg></span><h3>Talk</h3><p>Tap it to talk hands-free, and again to stop. Or hold it while you speak. Slide it sideways to say what to change.</p></li>
         <li><span class="k acc">EN</span><h3>Language</h3><p>Tap to switch between your phone’s languages. Hold it to add more.</p></li>
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#space"/></svg></span><h3>Space</h3><p>One space; CoolAik already puts one between two dictations. Swipe up and slide to move the cursor.</p></li>
         <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#backspace"/></svg></span><h3>Delete</h3><p>Tap for one character, hold for more. Swipe up to undo or redo.</p></li>
         <li><span class="k ton"><svg class="ic"><use href="icons.svg?v=0.5.1#return"/></svg></span><h3>Enter</h3><p>Search, send, go, done or a new line: whatever the app expects. Hold it to switch keyboards, swipe up for more keys.</p></li>
+        <li><span class="k"><svg class="ic"><use href="icons.svg?v=0.5.1#sparkle"/></svg></span><h3>AI skills</h3><p>The star in the bar under the mic. Tap it to pick a skill, hold it to run your default ones.</p></li>
       </ul>
     </div>
   </section>
@@ -111,8 +112,8 @@
         <p class="lead">CoolAik changes its keys to fit the field you’re in: an @ for email, a slash for web addresses, digits for numbers, phone numbers and dates. Want something else there? In settings, tap a place beside the mic and pick its key.</p>
         <p class="note">To pick from: two cursor keys you hold and slide, full stop, comma, question mark, select all, copy, cut, a key that switches to a keyboard with letters, and more. The mic and Enter stay where they are.</p>
       </div>
-      <img class="pic" src="img/fields.webp" width="1000" height="1459" loading="lazy"
-        alt="Six CoolAik bars, one for each kind of field. Text: paste, emoji, AI skills, the mic, space, delete and Enter. Email: an at sign, a hyphen and a full stop instead. Web: a slash, a colon and a full stop. Numbers, Phone and Date and time start with a 123 key and have a second row with the digits 1 to 0.">
+      <img class="pic" src="img/fields.webp" width="1000" height="1569" loading="lazy"
+        alt="Six CoolAik bars, one for each kind of field. Text: paste, emoji, 123, the mic, space, delete and Enter, with the AI bar below. Email: an at sign, a hyphen and a full stop instead. Web: a slash, a colon and a full stop. Numbers, Phone and Date and time start with a 123 key and have a second row with the digits 1 to 0.">
     </div>
   </section>
 
@@ -134,7 +135,7 @@
         <p class="lead">Swipe up on Enter, and every key that isn’t on your bar appears above it: 123 for numbers and symbols, another keyboard, CoolAik’s settings, punctuation and the rest. The panel floats over your app instead of pushing it up, and closes after one tap.</p>
       </div>
       <img class="pic" src="img/more.webp" width="1000" height="1330" loading="lazy"
-        alt="A chat on a phone with the More keys panel open above the CoolAik bar, magnified: keys with their names, Numbers and symbols, Switch keyboard and CoolAik settings, and a row of signs.">
+        alt="A chat on a phone with the More keys panel open above the CoolAik bar, magnified: keys with their names, Move cursor, Switch keyboard and CoolAik settings, and a row of signs.">
     </div>
   </section>
 
@@ -172,8 +173,8 @@
         <h2>Make it yours.</h2>
         <p class="lead">Follow your phone’s light or dark mode, or pick one of fifteen themes, from Light, Sand and Mint to Midnight, Forest and Wine. Then give the mic and Enter key one of twelve accent colours. And lift the keys off the bottom edge of the screen, as far as suits your thumb.</p>
       </div>
-      <img class="pic" src="img/themes.webp" width="1080" height="1300" loading="lazy"
-        alt="Eight CoolAik bars in different themes: light, dark, sand, midnight, mint, forest, rose and plum, each with its own accent colour.">
+      <img class="pic" src="img/themes.webp" width="1080" height="1562" loading="lazy"
+        alt="Six CoolAik keyboards in different themes: light, dark, mint, midnight, rose and forest, each with its own accent colour.">
     </div>
   </section>
 
