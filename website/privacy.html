@@ -25,7 +25,7 @@
   <article class="policy">
 <!-- policy: written from PRIVACY.md by docs/play-store/make_assets.py; edit PRIVACY.md, not this -->
 <h1>CoolAik Privacy Policy</h1>
-<p>Effective date: 29 December 2026</p>
+<p>Effective date: 31 December 2026</p>
 <p>CoolAik is a voice keyboard for Android. This policy explains what happens to your information when you use it.</p>
 <h2>In short</h2>
 <ul>
@@ -59,11 +59,11 @@
 <tr>
 <td>Text in the field you're editing</td>
 <td>While you use the keyboard</td>
-<td>CoolAik reads a short piece of text next to the cursor to delete words, add spaces between dictations, and check that Undo is safe. It remembers its own recent edits in memory so Undo and Redo work. That memory is cleared when you move to another text field, and is never saved.</td>
+<td>CoolAik reads the text around the cursor (up to 5,000 characters on each side) to delete words, add spaces between dictations, and find what Undo has to change. It remembers its own recent edits in memory so Undo and Redo work, from version 0.6.8 on for the last ten text fields you were in, also after you closed the keyboard. Edits in password fields are forgotten when you leave the field. That memory is never saved, and it is gone when Android ends the keyboard.</td>
 </tr>
 <tr>
 <td>Text you ask to change</td>
-<td>When you slide the mic sideways and say what to change, when you tap the key that applies an AI skill, each time you finish dictating unless you switched that off, and, only if you switched that on, each time you finish a sentence</td>
+<td>When you slide the mic sideways and say what to change, when you tap the key that applies an AI skill, each time you finish dictating unless you switched that off (to look for misheard words, too: see below), and, only if you switched that on, each time you finish a sentence</td>
 <td>The text in the field, the part you selected, or the sentence you just dictated with up to 200 characters of the text right before it, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI service you chose in settings (see below), which returns the new text. The name the app gives the field, such as "First name", can be sent along with your text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over.</td>
 </tr>
 <tr>
@@ -130,6 +130,10 @@ A single sentence is handed over with up to 200 characters of the text right bef
 understands it better. You can turn all AI features off in settings. Google's privacy policy applies to Gemini Nano:
 <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. On phones without Gemini Nano this feature works only with an AI service you set
 up yourself (next section); otherwise no text is handed over.</p>
+<p>From version 0.6.8, CoolAik also hands Gemini Nano the last sentences you dictated each time you finish, up to 600
+characters, to find words that the microphone may have misheard, to put a line under them and to offer you others. This happens only with
+Gemini Nano, on the phone itself, never with an AI service on the internet, and not in password fields. Nothing is
+saved. It stops when you turn off "Change text with AI" in settings.</p>
 <h2>Changing text with an AI service on the internet (optional)</h2>
 <p>In CoolAik's settings you can choose OpenAI, Claude (Anthropic), Gemini (Google), Mistral, Groq or OpenRouter instead
 of Gemini Nano, and enter an API key of your own for it. This is off until you do. Then, each time text is changed as
