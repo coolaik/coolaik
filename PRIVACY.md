@@ -10,7 +10,7 @@ CoolAik is a voice keyboard for Android. This policy explains what happens to yo
   your own API key for (OpenAI, Claude, Gemini, Mistral, Groq or OpenRouter), or, from version 0.8, for a CoolAik
   account. Unless you do one of these, CoolAik sends nothing anywhere. There is no advertising and no analytics.
 - **No account required.** An account is optional. If you sign in with Google (from version 0.8), we keep your **name and email address**,
-  your plan, how many AI changes you used, and your backup if you make one. If you then choose CoolAik's own AI, your
+  your plan, how many AI changes you used, and your backup if you make one. If you then choose CoolAik AI, your
   text goes through our server to the AI, and we don't keep it. You can delete the account in the app at any time
   (see "Your CoolAik account").
 - CoolAik keeps a **clipboard history** of your recent copies **on your phone only**, unless you switch on that the
@@ -20,7 +20,7 @@ CoolAik is a voice keyboard for Android. This policy explains what happens to yo
   phone itself instead (see below).
 - When you ask CoolAik to **change your text**, by voice or with a prompt you saved, the text is rewritten by
   **Gemini Nano on your phone**, Google's AI that is part of Android on some phones. If you chose an AI service on
-  the internet instead, the text goes to that service and nowhere else. If you chose CoolAik's own AI, it goes through
+  the internet instead, the text goes to that service and nowhere else. If you chose CoolAik AI, it goes through
   our server to the company that runs the AI.
 
 ## What CoolAik handles, and where it stays
@@ -75,7 +75,7 @@ with every sentence you dictate, too.
 A single sentence is handed over with up to 200 characters of the text right before it, so that the AI
 understands it better. You can turn all AI features off in settings. Google's privacy policy applies to Gemini Nano:
 https://policies.google.com/privacy. On phones without Gemini Nano this feature works only with an AI service you set
-up yourself or with CoolAik's own AI (next sections); otherwise no text is handed over.
+up yourself or with CoolAik AI (next sections); otherwise no text is handed over.
 
 From version 0.6.8, CoolAik also hands Gemini Nano the last sentences you dictated each time you finish, up to 600
 characters, to find words that the microphone may have misheard, to put a line under them and to offer you others. This happens only with
@@ -105,7 +105,7 @@ each request. To stop, choose "Gemini Nano, on this phone" in the same place, or
 
 ## Your CoolAik account (optional, from version 0.8)
 
-Everything in CoolAik works without an account, except its own AI and the backup. To use those, you sign in with Google,
+Everything in CoolAik works without an account, except CoolAik AI and the backup. To use those, you sign in with Google,
 in Google's own window. Google then tells our server your name, your email address, and a number that stands for your
 Google account. We never see your password. Google also sends the address of your profile picture, which we don't keep.
 
@@ -130,7 +130,7 @@ Google account. We never see your password. Google also sends the address of you
 Like any server, ours gets your phone's internet address (IP address) with each request. It keeps no record of requests;
 only when something fails may the address be noted with the error, for up to two weeks.
 
-**CoolAik's own AI:** if you choose it, CoolAik connects to our server when the keyboard opens. Each time text is changed
+**CoolAik AI:** if you choose it, CoolAik connects to our server when the keyboard opens. Each time text is changed
 as described above (also by itself when you finish dictating, unless you switched that off), the text and your
 instruction go to our server over an encrypted connection. The server passes them on to Cloudflare, the company that runs
 the AI model, without your name or email address, and sends the new text back to you. In
