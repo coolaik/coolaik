@@ -1,6 +1,6 @@
 # CoolAik Privacy Policy
 
-Effective date: 1 January 2027
+Effective date: 2 January 2027
 
 CoolAik is a voice keyboard for Android. This policy explains what happens to your information when you use it.
 
@@ -13,8 +13,8 @@ CoolAik is a voice keyboard for Android. This policy explains what happens to yo
   your plan, how many AI changes you used, and your backup if you make one. If you then choose CoolAik's own AI, your
   text goes through our server to the AI, and we don't keep it. You can delete the account in the app at any time
   (see "Your CoolAik account").
-- CoolAik keeps a **clipboard history** of your recent copies **on your phone only**. You choose how many, pin the ones to
-  keep, or turn it off.
+- CoolAik keeps a **clipboard history** of your recent copies **on your phone only**, unless you switch on that the
+  backup in your account includes it. You choose how many, pin the ones to keep, or turn it off.
 - Your speech is turned into text by **your phone's speech recognition service** (on most phones, Google's). That
   service may process your voice on its own servers, under its own privacy policy. Some languages it understands on the
   phone itself instead (see below).
@@ -32,7 +32,7 @@ CoolAik is a voice keyboard for Android. This policy explains what happens to yo
 | Text you ask to change | When you slide the mic sideways and say what to change, when you tap the key that applies an AI skill, each time you finish dictating unless you switched that off (to look for misheard words, too: see below), and, only if you switched that on, each time you finish a sentence | The text in the field, the part you selected, or the sentence you just dictated with up to 200 characters of the text right before it, goes with your instruction to Gemini Nano, the AI model on your phone, or to the AI you chose in settings (see below), which returns the new text. The name the app gives the field, such as "First name", can be sent along with your text. CoolAik puts it in place of the old one and remembers the old one in memory, so Undo can bring it back. Nothing is saved. Text in password fields is never handed over. |
 | The name of the field you are in | When your text goes to the AI, and only if you switched on "Read field names in more apps" and allowed it in Android's accessibility settings | Android's accessibility service tells CoolAik what the field is called, such as "First name", and whether it has several lines. The name goes to the AI with your text (see above). CoolAik uses nothing else from the screen, saves nothing of it and leaves password fields alone. You can switch it off in CoolAik's settings at any time. |
 | Clipboard | When you tap Paste | The last thing you copied is inserted into the text field. |
-| Clipboard history | When you copy text while CoolAik is your keyboard | Your last 50 copied texts (or the number you choose in CoolAik's settings, or none) are kept on your phone so you can paste them again. Copies that apps mark as sensitive, such as passwords from a password manager, are never kept. Nothing is sent anywhere. Removed when you clear the history, turn it off, clear the app's data or uninstall it. A copy you pin stays when you clear the history or turn it off, until you remove it, clear the app's data or uninstall it. |
+| Clipboard history | When you copy text while CoolAik is your keyboard | Your last 50 copied texts (or the number you choose in CoolAik's settings, or none) are kept on your phone so you can paste them again. Copies that apps mark as sensitive, such as passwords from a password manager, are never kept. Nothing is sent anywhere, unless you have an account and switched on "Include the clipboard" for its backup (see below). Removed when you clear the history, turn it off, clear the app's data or uninstall it. A copy you pin stays when you clear the history or turn it off, until you remove it, clear the app's data or uninstall it. |
 | Your settings: speech language, recently used emoji, theme, the keys you chose and made, your own AI skills | When you change them | Saved on your phone only, unless you make a backup of them in your account (see below). Removed from the phone when you clear the app's data or uninstall it. |
 | Your CoolAik account, if you sign in (from version 0.8) | When you tap "Sign in with Google" | Kept on our server until you delete the account: see "Your CoolAik account". |
 | Your API key, if you add one | When you choose an AI service on the internet | Saved on your phone only, encrypted with a key that Android's keystore holds. Sent only to the service it belongs to, with each request. Removed when you delete it in settings, clear the app's data or uninstall the app. |
@@ -85,12 +85,14 @@ saved. It stops when you turn off "Change text with AI" in settings.
 ## Changing text with an AI service on the internet (optional)
 
 In CoolAik's settings you can choose OpenAI, Claude (Anthropic), Gemini (Google), Mistral, Groq or OpenRouter instead
-of Gemini Nano, and enter an API key of your own for it. This is off until you do. Then, each time text is changed as
+of Gemini Nano, and enter an API key of your own for it. From version 0.8.1 you can add several services, also others by
+their own address, and choose for each skill which of them gets the text. This is off until you do. Then, each time text is changed as
 described above, CoolAik sends that text and your instruction straight from your phone to the service you chose (also
 by itself when you finish dictating, unless you switched that off), over an encrypted connection, together with your
 API key, and gets the new text back. The service also gets an instruction you write in settings, to find an emoji for
-it, and the words of the voice commands when you tap the button that translates them. Nothing of this goes to the
-developers of CoolAik, and nothing is sent at any other time. Text in password fields is never sent.
+it, and the words of the voice commands, to translate them into your phone's other languages: when you tap the button
+for that and, from version 0.8.2, once by itself for each language. Nothing of this goes to the developers of CoolAik,
+and nothing is sent at any other time. Text in password fields is never sent.
 
 What the service does with the text is covered by its own terms and privacy policy, and by your account with it:
 OpenAI (https://openai.com/policies/privacy-policy), Anthropic (https://www.anthropic.com/legal/privacy), Mistral
@@ -114,8 +116,11 @@ Google account. We never see your password. Google also sends the address of you
   itself.
 - **Your plan and until when you have it**, the day you first signed in, and a mark for each phone that is signed in.
 - **How many AI changes you used this month**, and in which month the last one was: each plan has a limit.
+- **What you bought**, if you buy Plus or Ultra on Google Play (from version 0.8.1): which plan, until when it is paid,
+  and the number Google Play gave the purchase. See "Buying a plan" below.
 - **Your backup**, if you tap "Back up now": your settings, the keys you made, your replacements and your AI skills.
-  Clipboard, pinned copies and API keys are never part of it.
+  Your clipboard history and pinned copies are part of it only if you switch on "Include the clipboard" (from version
+  0.8.1; it is off at first). The next backup after you switch it off no longer has them. API keys are never part of it.
 - **Whether you want news and offers by email**, and since when. We send you some only if you switch this on, and you can
   switch it off at any time.
 
@@ -125,12 +130,19 @@ only when something fails may the address be noted with the error, for up to two
 **CoolAik's own AI:** if you choose it, CoolAik connects to our server when the keyboard opens. Each time text is changed
 as described above (also by itself when you finish dictating, unless you switched that off), the text and your
 instruction go to our server over an encrypted connection. The server passes them on to Cloudflare, the company that runs
-the AI model, without your name or email address, and sends the new text back to you. Our server doesn't save or log
-your texts. Cloudflare says that it doesn't keep them after it has answered, and that it doesn't train AI with them. It may
+the AI model, without your name or email address, and sends the new text back to you. In
+the same way it translates the voice commands and finds an emoji for a skill you write; each counts as one change. Our
+server doesn't save or log your texts. Cloudflare says that it doesn't keep them after it has answered, and that it doesn't train AI with them. It may
 process them outside your country and outside the EU. Text in password fields is never sent.
 
+**Buying a plan:** you pay Google Play, not us. We never see your card or your bank account. When you look at your account
+in CoolAik, the app asks Google Play on your phone for the prices and for what you bought here. If you buy, the app gives
+Google Play a code made from your account's number, which says nothing about you, so that the plan reaches the right
+account. Our server then asks Google whether the purchase is paid, and again about once a day while you use CoolAik.
+Google Play also tells us about the sale itself, such as the country, the price and the order number.
+
 **How long, and your rights:** we keep all this until you delete the account, in CoolAik's settings (Account, "Delete
-account"). Then all of it is deleted from our server, backup included. "Sign out" only ends it on that phone. If you no
+account"). Then all of it is deleted from our server, backup included, and your subscription on Google Play isn't renewed. "Sign out" only ends it on that phone. If you no
 longer have the app, write to us and we delete it for you. You can also ask us what we have about you, get a copy of it,
 have it corrected, and complain to a data protection authority. We use your data to provide the account you asked for;
 for news by email, with your consent. We don't sell it or show it to anyone else.
@@ -156,7 +168,7 @@ That request contains no text you type.
 When you turn on any keyboard that isn't built into your phone, Android warns that it "may be able to collect all text
 you type". CoolAik doesn't store what you type or say. The only text it keeps is your clipboard history and the copies
 you pinned, on your phone, and it sends text nowhere, unless you chose an AI on the internet (see above). If you make a
-backup, your settings and AI skills are kept on our server, too.
+backup, your settings and AI skills are kept on our server, too, and your copies if you switched that on.
 
 ## Links you open
 
